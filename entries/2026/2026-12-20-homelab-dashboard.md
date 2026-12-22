@@ -77,7 +77,7 @@ Homepage :3000  --widgets-->  Proxmox / TrueNAS / OPNsense / Uptime Kuma
 ## Still to do
 
 - [x] Bring the offline Proxmox node back online, or pause its monitors (done 2026-12-22, node is back online)
-- [ ] Confirm the OPNsense widget works after the privilege change
+- [x] Confirm the OPNsense widget works after the privilege change
 - [ ] Add AdGuard Home and Nginx Proxy Manager widgets
 - [ ] Identify unknown devices in the firewall ARP table and monitor them
 - [ ] Clear the sample bookmarks from Homepage
@@ -87,3 +87,4 @@ Homepage :3000  --widgets-->  Proxmox / TrueNAS / OPNsense / Uptime Kuma
 
 - The Proxmox node that was offline is back online, so the two failing Uptime
   Kuma monitors for it should recover.
+- OPNsense widget works after the privilege change
