@@ -76,9 +76,14 @@ Homepage :3000  --widgets-->  Proxmox / TrueNAS / OPNsense / Uptime Kuma
 
 ## Still to do
 
-- [ ] Bring the offline Proxmox node back online, or pause its monitors
+- [x] Bring the offline Proxmox node back online, or pause its monitors (done 2026-12-22, node is back online)
 - [ ] Confirm the OPNsense widget works after the privilege change
 - [ ] Add AdGuard Home and Nginx Proxy Manager widgets
 - [ ] Identify unknown devices in the firewall ARP table and monitor them
 - [ ] Clear the sample bookmarks from Homepage
 - [ ] Consider giving Athena a wired connection to the lab LAN
+
+## Update 2026-12-22
+
+- The Proxmox node that was offline is back online, so the two failing Uptime
+  Kuma monitors for it should recover.
