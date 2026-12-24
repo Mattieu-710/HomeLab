@@ -88,3 +88,7 @@ Homepage :3000  --widgets-->  Proxmox / TrueNAS / OPNsense / Uptime Kuma
 - The Proxmox node that was offline is back online, so the two failing Uptime
   Kuma monitors for it should recover.
 - OPNsense widget works after the privilege change
+
+## Update 2026-12-24
+
+- The Proxmox node that was down is back up, on IP 192.168.0.140.
