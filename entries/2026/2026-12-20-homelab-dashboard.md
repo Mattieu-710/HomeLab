@@ -91,4 +91,4 @@ Homepage :3000  --widgets-->  Proxmox / TrueNAS / OPNsense / Uptime Kuma
 
 ## Update 2026-12-24
 
-- The Proxmox node that was down is back up, on IP 192.168.0.140.
+- The Proxmox node that was down is back up.
